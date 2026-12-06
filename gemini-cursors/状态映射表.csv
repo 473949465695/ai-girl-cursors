@@ -1,0 +1,18 @@
+﻿编号,文件名,中文名称,Windows角色,注册表键,形态描述,热点X(256),热点Y(256)
+1,normal_select.cur,正常选择,Normal select,Arrow,抱着深灰大箭头,24,26
+2,text_select.cur,文本选择,Text select,IBeam,抱 I 形光标、托腮思考,92,128
+3,link_select.cur,链接选择,Link select,Hand,伸手指向左上方,14,32
+4,working_in_background.cur,后台运行,Working in background,AppStarting,纯蓝环、捧腹大笑,80,140
+5,vertical_resize.cur,垂直调整,Vertical resize,SizeNS,攀着上下双向箭头,87,128
+6,horizontal_resize.cur,水平调整,Horizontal resize,SizeWE,两臂拉开左右双向箭头,128,128
+7,diagonal_resize_nwse.cur,斜向调整1,Diagonal resize 1,SizeNWSE,斜拽 ↖↘ 双向箭头,114,128
+8,diagonal_resize_nesw.cur,斜向调整2,Diagonal resize 2,SizeNESW,斜拽 ↙↗ 双向箭头,114,122
+9,move.cur,移动,Move,SizeAll,张开大手掌（画布抓手）,128,128
+10,help_select.cur,帮助选择,Help select,Help,抱箭头 + 大问号,73,15
+11,unavailable.cur,不可用,Unavailable,No,倒立、红色禁止符,128,115
+12,busy.cur,忙碌,Busy,Wait,蓝环带时钟指针、捧腹大笑,83,143
+13,alternate_select.cur,候选选择,Alternative select,UpArrow,头顶向上箭头,127,15
+14,precision_select.cur,精确选择,Precision select,Crosshair,戴眼镜抱十字准星,126,168
+15,handwriting.cur,手写,Pen,NWPen,抱着大铅笔,18,35
+16,location_select.cur,位置选择,Location select,Pin,手形 + 定位针,159,240
+17,person_select.cur,个人选择,Person select,Person,手形 + 小人,128,128

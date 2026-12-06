@@ -1,0 +1,6 @@
+raw_generated/
+_backup_chibi/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
